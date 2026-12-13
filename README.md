@@ -64,15 +64,15 @@ It aims to provide transparent measurements without inventing unavailable batter
 ## Screenshots
 
 ### Battery Health
-<img width="690" height="1536" alt="image" src="https://github.com/user-attachments/assets/69acbcf1-86ba-4ac6-bc86-7cf7a18c3e1c" />
+<img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/69acbcf1-86ba-4ac6-bc86-7cf7a18c3e1c" />
 
 
 ### App Usage
-<img width="690" height="1536" alt="image" src="https://github.com/user-attachments/assets/d1686f69-ba80-4f23-8f1a-55d12d0604ed" />
+<img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/d1686f69-ba80-4f23-8f1a-55d12d0604ed" />
 
 
 ### Battery History
-<img width="1084" height="2409" alt="image" src="https://github.com/user-attachments/assets/2bab4a83-fae0-4a2a-851e-0096a9780e92" />
+<img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/2bab4a83-fae0-4a2a-851e-0096a9780e92" />
 
 
 ## Technology Stack
